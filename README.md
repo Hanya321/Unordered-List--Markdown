@@ -2,3 +2,7 @@
 + C++
 - JAVA
 * VISUAL BASIC
++ C#
++ PYTHON
+  
+
